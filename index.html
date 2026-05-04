@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Dev Kumar portfolio focused on AI backend engineering, Go services, GCP, Kubernetes, Postgres, pgvector, LLM agents, RAG, durable workflows, GitOps, and observability."
+    />
+    <title>Dev Kumar | AI Backend Engineering</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="grid-backdrop" aria-hidden="true"></div>
+    <div class="signal-field" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <nav class="nav">
+        <a class="brand" href="#top" aria-label="Dev Kumar home">
+          <span class="brand-mark">DK</span>
+          <span>Dev Kumar</span>
+        </a>
+        <div class="nav-links" aria-label="Primary navigation">
+          <a href="#systems">Systems</a>
+          <a href="#experience">Experience</a>
+          <a href="#projects">Projects</a>
+          <a href="#research">Research</a>
+        </div>
+        <a class="nav-action" href="https://github.com/devthedevil" target="_blank" rel="noreferrer">GitHub</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero section">
+        <div class="section-inner hero-grid">
+          <div class="hero-copy reveal">
+            <p class="eyebrow">Go / GCP / Postgres / LLM agents / durable workflows</p>
+            <h1>
+              I build AI backends that stay
+              <span id="dynamicText" class="dynamic-text">recoverable by design.</span>
+            </h1>
+            <p class="hero-lede">
+              Backend engineer building production LLM systems, agentic workflows, RAG services, Go APIs, and
+              cloud-native infrastructure. I like the work where a powerful model becomes a reliable product surface:
+              typed, observable, retryable, cost-aware, and owned all the way through production.
+            </p>
+            <div class="hero-actions">
+              <a class="button primary" href="#projects">View Projects</a>
+              <a class="button ghost" href="https://leetcode.com/u/dev_kumar_dklv/" target="_blank" rel="noreferrer">LeetCode</a>
+            </div>
+          </div>
+
+          <div class="backend-console reveal" aria-label="AI backend console">
+            <div class="console-top">
+              <span></span>
+              <span></span>
+              <span></span>
+            </div>
+            <div class="console-body">
+              <div class="console-row active">
+                <span>api</span>
+                <strong>Go Gin, REST, gRPC, clean service contracts</strong>
+              </div>
+              <div class="console-row">
+                <span>agent</span>
+                <strong>tool-use, structured outputs, orchestration state</strong>
+              </div>
+              <div class="console-row">
+                <span>memory</span>
+                <strong>Postgres, pgvector, JSONB, retrieval grounding</strong>
+              </div>
+              <div class="console-row">
+                <span>run</span>
+                <strong>GKE, Cloud Run, Docker, GitOps deploys</strong>
+              </div>
+              <div class="console-row">
+                <span>trust</span>
+                <strong>OpenTelemetry, retries, idempotency, evals</strong>
+              </div>
+            </div>
+            <div class="quality-panel">
+              <span>workflow confidence</span>
+              <div class="meter"><i></i></div>
+              <strong>state durable, result grounded</strong>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="metric-band" aria-label="Impact highlights">
+        <div class="metric">
+          <strong>99.9%</strong>
+          <span>AI service uptime</span>
+        </div>
+        <div class="metric">
+          <strong>60%</strong>
+          <span>manual workload cut</span>
+        </div>
+        <div class="metric">
+          <strong>1K+</strong>
+          <span>daily AI queries</span>
+        </div>
+        <div class="metric">
+          <strong>2 days</strong>
+          <span>release cycle achieved</span>
+        </div>
+      </section>
+
+      <section id="systems" class="section systems-section">
+        <div class="section-inner">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Backend operating loop</p>
+            <h2>From document-heavy input to durable AI workflow</h2>
+            <p>
+              I keep returning to systems where reliability is the real product feature: ingest the messy input, ground
+              the model in retrievable context, execute tools through typed contracts, persist workflow state, and make
+              every failure mode observable enough to improve the next release.
+            </p>
+          </div>
+
+          <div class="diagram-panel reveal">
+            <svg class="system-diagram" viewBox="0 0 1180 560" role="img" aria-labelledby="diagramTitle diagramDesc">
+              <title id="diagramTitle">AI backend workflow architecture</title>
+              <desc id="diagramDesc">
+                Diagram showing documents and product events flowing through ingestion, vector retrieval, agent
+                orchestration, Go APIs, durable workflow state, observability, and customer-facing product surfaces.
+              </desc>
+              <defs>
+                <linearGradient id="mainFlow" x1="0%" y1="0%" x2="100%" y2="0%">
+                  <stop offset="0%" stop-color="#35d8d0" />
+                  <stop offset="44%" stop-color="#f7c948" />
+                  <stop offset="100%" stop-color="#8ab4ff" />
+                </linearGradient>
+                <filter id="softGlow">
+                  <feGaussianBlur stdDeviation="4" result="blur" />
+                  <feMerge>
+                    <feMergeNode in="blur" />
+                    <feMergeNode in="SourceGraphic" />
+                  </feMerge>
+                </filter>
+              </defs>
+
+              <path class="flow-line" d="M222 270 C260 230, 300 206, 344 198" />
+              <path class="flow-line" d="M524 214 C558 238, 584 268, 612 302" />
+              <path class="flow-line" d="M818 310 C848 286, 878 262, 912 238" />
+              <path class="branch-line" d="M690 194 C734 126, 806 112, 866 136" />
+              <path class="branch-line alt" d="M928 312 C870 424, 708 456, 560 418" />
+
+              <g class="node cyan" transform="translate(52 208)">
+                <rect width="170" height="132" rx="8" />
+                <text x="85" y="52" text-anchor="middle">Input</text>
+                <text x="85" y="84" text-anchor="middle">docs | events</text>
+              </g>
+
+              <g class="node yellow" transform="translate(344 130)">
+                <rect width="180" height="132" rx="8" />
+                <text x="90" y="52" text-anchor="middle">Retrieval</text>
+                <text x="90" y="84" text-anchor="middle">pgvector | RAG</text>
+              </g>
+
+              <g class="node green" transform="translate(612 232)">
+                <rect width="206" height="142" rx="8" />
+                <text x="103" y="54" text-anchor="middle">Workflow</text>
+                <text x="103" y="86" text-anchor="middle">tools | retries</text>
+              </g>
+
+              <g class="node blue" transform="translate(912 152)">
+                <rect width="220" height="142" rx="8" />
+                <text x="110" y="54" text-anchor="middle">Product API</text>
+                <text x="110" y="86" text-anchor="middle">Go | React</text>
+              </g>
+
+              <g class="node pink" transform="translate(866 76)">
+                <rect width="220" height="112" rx="8" />
+                <text x="110" y="44" text-anchor="middle">Observability</text>
+                <text x="110" y="74" text-anchor="middle">traces | evals</text>
+              </g>
+
+              <g class="note" transform="translate(276 386)">
+                <rect width="394" height="104" rx="8" />
+                <text class="note-title" x="24" y="33">WORK I KEEP CHOOSING</text>
+                <text class="note-line" x="24" y="61">make AI workflows</text>
+                <text class="note-line" x="24" y="84">survive real operations</text>
+              </g>
+            </svg>
+          </div>
+
+          <div class="craft-grid">
+            <article class="craft-card reveal">
+              <span class="craft-index">01</span>
+              <h3>Own the service boundary</h3>
+              <p>
+                I like APIs that make hard workflows feel simple: typed payloads, explicit timeouts, context-aware
+                concurrency, auth, request IDs, and clean failure contracts.
+              </p>
+            </article>
+            <article class="craft-card reveal">
+              <span class="craft-index">02</span>
+              <h3>Make agents dependable</h3>
+              <p>
+                Structured outputs, tool-use contracts, grounding, retries, idempotency, and evaluation harnesses turn
+                nondeterministic behavior into something teams can operate.
+              </p>
+            </article>
+            <article class="craft-card reveal">
+              <span class="craft-index">03</span>
+              <h3>Ship with ownership</h3>
+              <p>
+                Startup-speed systems still need production habits: GitOps, observability, on-call readiness, database
+                care, and the willingness to trace a bug across every layer.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="experience" class="section experience-section">
+        <div class="section-inner">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Professional experience</p>
+            <h2>AI services, workflow orchestration, and backend ownership</h2>
+          </div>
+
+          <div class="timeline">
+            <article class="timeline-item reveal">
+              <div class="timeline-meta">
+                <span>Mar 2025 - Present</span>
+                <strong>Sprouts AI</strong>
+              </div>
+              <div class="timeline-content">
+                <h3>Backend / AI Engineer</h3>
+                <p class="location">Chicago, IL</p>
+                <ul>
+                  <li>
+                    Built a production AI hiring agent on greenfield infrastructure: Python/FastAPI backend integrating
+                    OpenAI Responses API and Anthropic Claude APIs, with PostgreSQL + pgvector for embeddings,
+                    sustaining 99.9% uptime at sub-800ms p95 latency across 1K+ daily queries.
+                  </li>
+                  <li>
+                    Designed agentic workflows with durable orchestration patterns, structured outputs (Pydantic / JSON
+                    Schema), tool-use, and grounded RAG retrieval, lifting recommendation accuracy 35% and cutting
+                    manual operator workload 60%.
+                  </li>
+                  <li>
+                    Owned services end-to-end from architecture through production on GKE / Cloud Run with Docker and
+                    Kubernetes, GitOps-style declarative deploys, and full OpenTelemetry observability, operating with
+                    high autonomy at startup pace.
+                  </li>
+                  <li>
+                    Built a production Go service (Gin) aggregating workflow, candidate, and job status from multiple
+                    upstream backends behind clean REST endpoints, using goroutines + channels for fan-out/fan-in,
+                    context.WithTimeout for upstream HTTP clients, and middleware for request IDs, logging, panic
+                    recovery, and auth.
+                  </li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="timeline-item reveal">
+              <div class="timeline-meta">
+                <span>Aug 2023 - Mar 2025</span>
+                <strong>Resilience Inc</strong>
+              </div>
+              <div class="timeline-content">
+                <h3>Backend / Full-Stack Engineer</h3>
+                <p class="location">Chicago, IL</p>
+                <ul>
+                  <li>
+                    Engineered production backend services in Java, Node.js, and Python with PostgreSQL persistence and
+                    event-driven workflows on Kubernetes, scaling to 500K+ monthly requests with horizontal autoscaling
+                    and resilient retry/idempotency patterns.
+                  </li>
+                  <li>
+                    Built React + TypeScript front ends consuming REST and GraphQL APIs, owning features end-to-end
+                    across the stack, modeling content lifecycle and user state into typed schemas shared between UI and
+                    backend.
+                  </li>
+                  <li>
+                    Drove CI/CD on Docker/Kubernetes with GitOps-style declarative deploys and Prometheus/Grafana
+                    observability, cutting release cycles from 2 weeks to 2 days and reducing production incidents 45%.
+                  </li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="timeline-item reveal">
+              <div class="timeline-meta">
+                <span>Apr 2018 - Aug 2023</span>
+                <strong>Tata Steel</strong>
+              </div>
+              <div class="timeline-content">
+                <h3>Software Engineer / IT Project Manager</h3>
+                <ul>
+                  <li>
+                    Architected high-availability cloud-native microservices in Java, Python, and Go on Kubernetes
+                    powering enterprise systems, achieving 99.99% uptime and 40% faster API response times across 5+
+                    business domains for 40K+ users.
+                  </li>
+                  <li>
+                    Built durable, event-driven backend workflows with PostgreSQL and message queues, applying retry
+                    logic, idempotency, and distributed-transaction patterns transferable to Temporal-style workflow
+                    orchestration.
+                  </li>
+                  <li>
+                    Led a 12-person cross-functional team across full SDLC: code reviews, automated testing, Git-based
+                    CI/CD, and architectural standards, cutting production incidents 50% and mentoring engineers on
+                    backend systems patterns.
+                  </li>
+                </ul>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="section projects-section">
+        <div class="section-inner">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Selected projects</p>
+            <h2>AI, backend, systems, and product builds with clear source links</h2>
+            <p>
+              Demo and source-code links are separated wherever a live demo exists.
+            </p>
+          </div>
+
+          <div class="projects-grid">
+            <article class="project-card featured reveal">
+              <h3>AskMyStore</h3>
+              <p>
+                Full-stack RAG app that ingests semi-structured catalog data, embeds it into a vector store, and serves
+                grounded LLM answers with citations through a Python/FastAPI backend and React UI.
+              </p>
+              <div class="tags">
+                <span>RAG</span>
+                <span>FastAPI</span>
+                <span>React</span>
+              </div>
+              <div class="project-links">
+                <a class="project-link demo" href="https://askmystore.vercel.app/" target="_blank" rel="noreferrer">Demo</a>
+                <a class="project-link source" href="https://github.com/devthedevil/AskMyStore" target="_blank" rel="noreferrer">Source code</a>
+              </div>
+            </article>
+
+            <article class="project-card featured reveal">
+              <h3>LangChain Chat with Search</h3>
+              <p>
+                AI agent using tool-use, zero-shot reasoning, prompt orchestration, and retrieval over live search and
+                Wikipedia-style sources.
+              </p>
+              <div class="tags">
+                <span>Agent</span>
+                <span>Tool use</span>
+                <span>Retrieval</span>
+              </div>
+              <div class="project-links">
+                <a class="project-link source" href="https://github.com/devthedevil/LangChain-Chat-with-Search" target="_blank" rel="noreferrer">Source code</a>
+              </div>
+            </article>
+
+            <article class="project-card reveal">
+              <h3>TradeSentinel</h3>
+              <p>
+                Market-aware trading dashboard focused on signal visibility, portfolio state, and practical decision
+                support for active monitoring workflows.
+              </p>
+              <div class="tags">
+                <span>Dashboard</span>
+                <span>Signals</span>
+                <span>Monitoring</span>
+              </div>
+              <div class="project-links">
+                <a class="project-link demo" href="https://tradesentinel.vercel.app/" target="_blank" rel="noreferrer">Demo</a>
+                <a class="project-link source" href="https://github.com/devthedevil/tradesentinel" target="_blank" rel="noreferrer">Source code</a>
+              </div>
+            </article>
+
+            <article class="project-card reveal">
+              <h3>Real-Time Stock Market Analysis Pipeline</h3>
+              <p>
+                Streaming analytics pipeline ingesting market tick data with Python and PySpark, built around
+                time-sensitive signal generation and data reliability.
+              </p>
+              <div class="tags">
+                <span>Python</span>
+                <span>PySpark</span>
+                <span>Streaming</span>
+              </div>
+              <div class="project-links">
+                <a class="project-link source" href="https://github.com/devthedevil/Realtime-Stock-Market-Analysis" target="_blank" rel="noreferrer">Source code</a>
+              </div>
+            </article>
+
+            <article class="project-card reveal">
+              <h3>CME MDP 3.0 Multicast Feed Handler</h3>
+              <p>
+                Low-latency market data feed handler focused on structured protocol parsing, event handling, multicast
+                networking, and performance-aware C/C++ systems work.
+              </p>
+              <div class="tags">
+                <span>C++</span>
+                <span>Networking</span>
+                <span>Performance</span>
+              </div>
+              <div class="project-links">
+                <a class="project-link source" href="https://github.com/devthedevil/CME-Multicast-Market-Data-Feed-Handler-C-" target="_blank" rel="noreferrer">Source code</a>
+              </div>
+            </article>
+
+            <article class="project-card reveal">
+              <h3>EXPOS Experimental Operating System</h3>
+              <p>
+                Experimental operating system with paging, scheduling, system-call interface, and process/memory
+                management.
+              </p>
+              <div class="tags">
+                <span>OS</span>
+                <span>C</span>
+                <span>Assembly</span>
+              </div>
+              <div class="project-links">
+                <a class="project-link source" href="https://github.com/devthedevil/EXPOS" target="_blank" rel="noreferrer">Source code</a>
+              </div>
+            </article>
+
+            <article class="project-card reveal">
+              <h3>Linux Character Device Driver</h3>
+              <p>
+                Linux character device driver in C with open/read/write/release/ioctl semantics and low-level OS
+                development.
+              </p>
+              <div class="tags">
+                <span>C</span>
+                <span>Kernel</span>
+                <span>Driver</span>
+              </div>
+              <div class="project-links">
+                <a class="project-link source" href="https://github.com/devthedevil/Character-Device-Driver" target="_blank" rel="noreferrer">Source code</a>
+              </div>
+            </article>
+
+            <article class="project-card reveal">
+              <h3>STRANGERS</h3>
+              <p>
+                Social interaction application showing full-stack product work, user flows, state management, and
+                production-oriented interface thinking.
+              </p>
+              <div class="tags">
+                <span>Full stack</span>
+                <span>Product</span>
+                <span>State</span>
+              </div>
+              <div class="project-links">
+                <a class="project-link source" href="https://github.com/devthedevil/Strangers" target="_blank" rel="noreferrer">Source code</a>
+              </div>
+            </article>
+
+            <article class="project-card reveal">
+              <h3>16-Bit RISC Processor</h3>
+              <p>
+                Verilog processor with custom ISA, ALU, and control unit verified through simulation testbenches.
+              </p>
+              <div class="tags">
+                <span>Verilog</span>
+                <span>RISC</span>
+                <span>Hardware</span>
+              </div>
+              <div class="project-links">
+                <a class="project-link source" href="https://github.com/devthedevil/Hardware-lab" target="_blank" rel="noreferrer">Source code</a>
+              </div>
+            </article>
+
+            <article class="project-card reveal">
+              <h3>Pitch Perfect</h3>
+              <p>
+                iOS app for recording and transforming voice playback, reflecting mobile UI, audio handling, and
+                interaction design fundamentals.
+              </p>
+              <div class="tags">
+                <span>iOS</span>
+                <span>Audio</span>
+                <span>Mobile</span>
+              </div>
+              <div class="project-links">
+                <a class="project-link source" href="https://github.com/devthedevil/Pitch_Perfect" target="_blank" rel="noreferrer">Source code</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="research" class="section research-section">
+        <div class="section-inner research-grid">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Publication</p>
+            <h2>Recommendation research that still shapes the systems work</h2>
+            <p>
+              The IEEE paper compared collaborative, content-based, and hybrid models through feature engineering and
+              improved error functions. That same evaluation habit carries into RAG quality, embedding retrieval, agent
+              decisions, and backend ranking workflows.
+            </p>
+          </div>
+          <div class="research-card reveal">
+            <h3>A Comparative Study of Movie Recommendation Systems</h3>
+            <p>
+              Focused on feature engineering, model comparison, and improved error functions across recommendation
+              approaches.
+            </p>
+            <div class="project-links">
+              <a class="project-link paper" href="https://ieeexplore.ieee.org/document/10094480" target="_blank" rel="noreferrer">Paper</a>
+              <a class="project-link source" href="https://github.com/devthedevil/Comparative-Study-of-Movie-Recommendation-System/blob/main/Netflix_Movie.ipynb" target="_blank" rel="noreferrer">Source code</a>
+              <a class="project-link certificate" href="https://drive.google.com/file/d/1rayr6Cht6quyLUJOXWOAcBi_rxQp2Ol0/view" target="_blank" rel="noreferrer">Certificate</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span>Dev Kumar</span>
+      <a href="#top">Back to top</a>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
